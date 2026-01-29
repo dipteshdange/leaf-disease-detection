@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disease Detection Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h2>🧪 Detection Result</h2>
+
+        <img 
+         src="{{ url_for('static', filename=image) }}" 
+        class="result-img" 
+        alt="Uploaded leaf image"
+        />
+
+
+        <div class="info-box">
+            <p><span class="label">Disease:</span> {{ disease }}</p>
+            <p><span class="label">Confidence:</span> {{ confidence }}%</p>
+        </div>
+
+        <div class="info-box">
+            <p><span class="label">Treatment:</span> {{ treatment }}</p>
+            <p><span class="label">Prevention:</span> {{ prevention }}</p>
+            <p><span class="label">Fertilizer:</span> {{ fertilizer }}</p>
+        </div>
+
+        <div class="center">
+            <a href="/">
+                <button type="button">Check Another Leaf</button>
+            </a>
+        </div>
+    </div>
+
+
+</div>
+
+</body>
+</html>

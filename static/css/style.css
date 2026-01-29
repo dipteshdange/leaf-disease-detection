@@ -1,0 +1,93 @@
+/* Page background */
+body {
+    background: linear-gradient(to right, #e8f5e9, #f1f8e9);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+
+    /* ✅ CENTER PAGE CONTENT */
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Card */
+.card {
+    background: #ffffff;
+    width: 90%;
+    max-width: 900px;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #4e6e4e;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+/* Upload box */
+.upload-box {
+    border: 2px dashed #66bb6a;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    margin: 20px 0;
+    background-color: #f9fff9;
+}
+
+.upload-box label {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+.upload-box input {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* Button */
+.center {
+    text-align: center;
+}
+
+button {
+    background-color: #2e7d32;
+    color: white;
+    padding: 14px 40px;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #1b5e20;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #555;
+    font-size: 14px;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaf Disease Detection</title>
+
+    <!-- ✅ CSS LINK (THIS WAS MISSING) -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>🌿 Leaf Disease Detection</h1>
+
+        <p class="subtitle">
+            Upload a crop leaf image to detect disease and get treatment suggestions
+        </p>
+
+        <form action="/predict" method="post" enctype="multipart/form-data">
+            <div class="upload-box">
+                <label for="leaf">Select Leaf Image</label><br>
+                <input type="file" id="leaf" name="leaf" accept="image/*" required>
+            </div>
+
+            <div class="center">
+                <button type="submit">Detect Disease</button>
+            </div>
+        </form>
+
+        <div class="footer">
+            AI-based Crop Disease Detection System
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

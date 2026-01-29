@@ -1,0 +1,25 @@
+{
+  "Potato___Early_blight": {
+    "treatment": "Begin fungicide application as soon as small brown circular spots with concentric rings appear on older leaves. Use Chlorothalonil (2 g per liter of water) and repeat spraying every 8–10 days. Focus spray coverage on lower foliage where the disease usually starts.",
+    "prevention": "Select healthy, certified seed tubers and avoid planting potatoes in the same field year after year. Remove diseased leaves during early infection stages and destroy crop residues after harvest to reduce fungal survival in soil.",
+    "fertilizer": "Apply adequate phosphorus during land preparation to promote strong root development. Maintain moderate nitrogen levels and supply sufficient potassium to enhance plant vigor and reduce stress-related infections."
+  },
+
+  "Potato___Late_blight": {
+    "treatment": "Apply Mancozeb (2.5 g per liter) preventively when cool temperatures and high humidity persist for several days. During severe outbreaks, use a systemic fungicide combination and repeat application every 6–7 days until weather conditions improve.",
+    "prevention": "Ensure fields are well-drained and avoid water stagnation near plants. Irrigate only during morning hours to allow leaves to dry quickly. Regularly inspect fields and uproot infected plants immediately to stop rapid disease spread.",
+    "fertilizer": "Use split nitrogen application instead of a single heavy dose. Increase potassium supply to improve resistance against fungal invasion. Supplement with micronutrients if leaf yellowing or weak growth is observed."
+  },
+
+  "Tomato_Early_blight": {
+    "treatment": "Remove affected lower leaves at the initial stage and spray Mancozeb (2 g per liter) uniformly over plants. Continue spraying at 7–10 day intervals, especially during warm and humid conditions that favor disease development.",
+    "prevention": "Avoid continuous tomato cultivation in the same plot. Use staking or trellising to keep foliage off the ground. Apply organic mulch to minimize soil-borne spores splashing onto leaves during irrigation or rainfall.",
+    "fertilizer": "Increase potassium application during vegetative growth to strengthen leaf tissue. Apply nitrogen in controlled quantities and avoid excessive urea usage, which increases susceptibility to leaf diseases."
+  },
+
+  "Tomato_Late_blight": {
+    "treatment": "Initiate fungicide spray immediately when water-soaked patches or dark lesions appear on leaves and stems. Use Cymoxanil + Mancozeb mixture (2 g per liter) and repeat every 5–6 days during prolonged cloudy or rainy weather.",
+    "prevention": "Adopt drip irrigation to prevent leaf wetness. Maintain wider plant spacing for better air movement. Avoid planting tomatoes near potato fields, as the disease can spread rapidly between these crops.",
+    "fertilizer": "Apply balanced nutrition with emphasis on potassium and calcium during flowering and fruit development stages. Avoid late-stage nitrogen application, which delays maturity and increases disease severity."
+  }
+}
